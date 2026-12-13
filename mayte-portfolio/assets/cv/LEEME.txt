@@ -1,0 +1,2 @@
+Coloca aqui tu CV real con el nombre exacto: cv-mayte-parina.pdf
+El boton "Descargar CV" del sitio ya apunta a esta carpeta.

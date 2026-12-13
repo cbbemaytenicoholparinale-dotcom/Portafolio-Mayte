@@ -1,0 +1,69 @@
+PORTAFOLIO WEB — MAYTE PARINA
+==============================
+
+CÓMO VER EL SITIO
+------------------
+1. Descomprime el zip.
+2. Haz doble clic en "index.html" (se abre en tu navegador).
+   No necesitas instalar nada ni tener internet, salvo para cargar las
+   fuentes de Google e íconos (Tabler Icons) la primera vez.
+
+ESTRUCTURA DE ARCHIVOS
+-----------------------
+index.html          -> Todo el contenido y texto del sitio
+css/styles.css       -> Colores, tipografías y estilos
+js/script.js          -> Menú móvil, tarjetas volteables, filtro y carrusel
+assets/img/           -> Aquí van las fotos y trabajos del portafolio
+assets/cv/             -> Aquí va tu CV en PDF (cv-mayte-parina.pdf)
+
+CÓMO AGREGAR TUS TRABAJOS AL PORTAFOLIO
+-----------------------------------------
+1. Guarda tus imágenes dentro de "assets/img/" (ejemplo: trabajo1.jpg).
+2. Abre "index.html" con un editor de texto y busca la sección
+   "<!-- PORTAFOLIO -->".
+3. Cada trabajo está dentro de una tarjeta como esta:
+
+   <article class="work-card" data-cat="branding">
+     <div class="work-card__img ph-branding"><i class="ti ti-photo"></i></div>
+     <div class="work-card__body">
+       <span class="work-card__tag">Branding</span>
+       <h3>Nombre del proyecto</h3>
+     </div>
+   </article>
+
+4. Reemplaza la línea del ícono por tu imagen real:
+
+   <div class="work-card__img">
+     <img src="assets/img/trabajo1.jpg" alt="Nombre del proyecto" style="width:100%;height:100%;object-fit:cover;">
+   </div>
+
+5. Cambia "Nombre del proyecto" y la categoría (data-cat) según
+   corresponda: branding, redes, editorial, ilustracion o fotografia.
+   Los botones de filtro de arriba usan esas mismas categorías.
+6. Puedes copiar y pegar una tarjeta completa para agregar más trabajos.
+
+CÓMO CAMBIAR LA FOTO DE PERFIL
+--------------------------------
+Reemplaza el archivo "assets/img/mayte-foto.png" por tu foto (mismo
+nombre) o cambia la ruta "src" en el hero y en la sección "Sobre mí"
+dentro de index.html.
+
+CÓMO ACTIVAR LOS ÍCONOS DE CONTACTO
+--------------------------------------
+En index.html busca los íconos de WhatsApp, Instagram y TikTok
+(hay dos bloques: uno en "Contacto" y otro en el pie de página) y
+reemplaza cada href="#" por tu enlace real, por ejemplo:
+
+  WhatsApp:  https://wa.me/591XXXXXXXX
+  Instagram: https://instagram.com/tuusuario
+  TikTok:    https://tiktok.com/@tuusuario
+
+CÓMO AGREGAR TU CV
+--------------------
+Coloca tu archivo PDF dentro de "assets/cv/" con el nombre exacto
+"cv-mayte-parina.pdf". El botón "Descargar CV" ya apunta ahí.
+
+PUBLICAR EL SITIO EN INTERNET
+-------------------------------
+Puedes subir esta carpeta completa (tal cual) a servicios gratuitos
+como Netlify, Vercel o GitHub Pages para tener tu portafolio en línea.
